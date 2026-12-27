@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Abhay Mathur
 
-<!--
-**abhaymathur/abhaymathur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer based in Karlsruhe, Germany, with 7 years of experience building high-throughput Java and Spring systems.
 
-Here are some ideas to get you started:
+I have worked on backend platforms serving 150M+ customers, including Kafka-based event systems handling 10K+ events per second and 50M+ events per day, high-volume REST APIs, Spring Security authorization layers, and event-driven AWS architectures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core stack
+
+Java 21 · Spring Boot · Spring Security · Kafka · REST APIs · Hibernate/JPA · PostgreSQL · Oracle · Redis · AWS · Docker · Kubernetes · Jenkins · JUnit · Mockito
+
+### What I focus on
+
+- Distributed and event-driven systems
+- API design, reliability, idempotency, and observability
+- Performance optimization and production incident response
+- Secure backend services with RBAC, JWT validation, and audit logging
+- Practical AI-assisted engineering workflows for delivery and testing
+
+### Background
+
+- Senior Software Engineer, Southwest Airlines, Dallas
+- Software Engineer, Hewlett Packard Enterprise, Bengaluru
+- M.S. Computer Science, Arizona State University
+- English: native-like · German: B2
+
+[LinkedIn](https://www.linkedin.com/in/abhay-mathur)
